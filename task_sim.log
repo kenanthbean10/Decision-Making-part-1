@@ -1,0 +1,411 @@
+2026-05-01 22:37:41,992 INFO [worker1] WorkerAgent started
+2026-05-01 22:37:42,313 INFO [worker2] WorkerAgent started
+2026-05-01 22:37:42,655 INFO [worker3] WorkerAgent started
+2026-05-01 22:37:42,971 INFO [Manager] ManagerAgent started
+2026-05-01 22:37:42,973 INFO 
+=== Episode 1 ===
+2026-05-01 22:37:42,974 INFO [Manager] Negotiating with worker1@localhost
+2026-05-01 22:37:42,976 INFO [Manager] SENT task_request to worker1@localhost
+2026-05-01 22:37:42,977 INFO [worker1] GOT: task_request
+2026-05-01 22:37:42,977 INFO [worker1] NO REPLY fault (skipping reply)
+2026-05-01 22:37:45,977 INFO [Manager] NEGOTIATE: timeout waiting for reply from worker1@localhost
+2026-05-01 22:37:45,978 INFO [Manager] worker1@localhost failed to reply
+2026-05-01 22:37:45,983 INFO [Manager] Reassigned to worker3@localhost
+2026-05-01 22:37:46,196 INFO [Manager] Negotiating with worker3@localhost
+2026-05-01 22:37:46,197 INFO [Manager] SENT task_request to worker3@localhost
+2026-05-01 22:37:46,198 INFO [worker3] GOT: task_request
+2026-05-01 22:37:46,199 INFO [worker3] task_accepted
+2026-05-01 22:37:46,200 INFO [Manager] worker3@localhost accepted
+2026-05-01 22:37:46,200 INFO [Manager] Executing on worker3@localhost
+2026-05-01 22:37:46,201 INFO [Manager] SENT do_work to worker3@localhost
+2026-05-01 22:37:46,201 INFO [worker3] GOT: do_work
+2026-05-01 22:37:46,711 INFO [worker3] work_done
+2026-05-01 22:37:46,712 INFO [Manager] Success in 3.74s
+2026-05-01 22:37:46,713 INFO 
+=== Episode 2 ===
+2026-05-01 22:37:46,716 INFO [Manager] Negotiating with worker3@localhost
+2026-05-01 22:37:46,716 INFO [Manager] SENT task_request to worker3@localhost
+2026-05-01 22:37:46,719 INFO [worker3] GOT: task_request
+2026-05-01 22:37:46,719 INFO [worker3] task_accepted
+2026-05-01 22:37:46,720 INFO [Manager] worker3@localhost accepted
+2026-05-01 22:37:46,721 INFO [Manager] Executing on worker3@localhost
+2026-05-01 22:37:46,721 INFO [Manager] SENT do_work to worker3@localhost
+2026-05-01 22:37:46,721 INFO [worker3] GOT: do_work
+2026-05-01 22:37:47,233 INFO [worker3] work_done
+2026-05-01 22:37:47,236 INFO [Manager] Success in 0.52s
+2026-05-01 22:37:47,241 INFO 
+=== Episode 3 ===
+2026-05-01 22:37:47,245 INFO [Manager] Negotiating with worker2@localhost
+2026-05-01 22:37:47,249 INFO [Manager] SENT task_request to worker2@localhost
+2026-05-01 22:37:47,252 INFO [worker2] GOT: task_request
+2026-05-01 22:37:47,253 INFO [worker2] task_accepted
+2026-05-01 22:37:47,253 INFO [Manager] worker2@localhost accepted
+2026-05-01 22:37:47,254 INFO [Manager] Executing on worker2@localhost
+2026-05-01 22:37:47,254 INFO [Manager] SENT do_work to worker2@localhost
+2026-05-01 22:37:47,256 INFO [worker2] GOT: do_work
+2026-05-01 22:37:47,773 INFO [worker2] work_done
+2026-05-01 22:37:47,777 INFO [Manager] Success in 0.54s
+2026-05-01 22:37:47,778 INFO 
+=== Episode 4 ===
+2026-05-01 22:37:47,780 INFO [Manager] Negotiating with worker1@localhost
+2026-05-01 22:37:47,783 INFO [Manager] SENT task_request to worker1@localhost
+2026-05-01 22:37:47,788 INFO [worker1] GOT: task_request
+2026-05-01 22:37:47,789 INFO [worker1] NO REPLY fault (skipping reply)
+2026-05-01 22:37:50,803 INFO [Manager] NEGOTIATE: timeout waiting for reply from worker1@localhost
+2026-05-01 22:37:50,804 INFO [Manager] worker1@localhost failed to reply
+2026-05-01 22:37:50,806 INFO [Manager] Reassigned to worker3@localhost
+2026-05-01 22:37:51,022 INFO [Manager] Negotiating with worker3@localhost
+2026-05-01 22:37:51,023 INFO [Manager] SENT task_request to worker3@localhost
+2026-05-01 22:37:51,023 INFO [worker3] GOT: task_request
+2026-05-01 22:37:51,023 INFO [worker3] NO REPLY fault (skipping reply)
+2026-05-01 22:37:54,028 INFO [Manager] NEGOTIATE: timeout waiting for reply from worker3@localhost
+2026-05-01 22:37:54,029 INFO [Manager] worker3@localhost failed to reply
+2026-05-01 22:37:54,031 INFO [Manager] Reassigned to worker2@localhost
+2026-05-01 22:37:54,249 INFO [Manager] Negotiating with worker2@localhost
+2026-05-01 22:37:54,249 INFO [Manager] SENT task_request to worker2@localhost
+2026-05-01 22:37:54,251 INFO [worker2] GOT: task_request
+2026-05-01 22:37:54,252 INFO [worker2] task_accepted
+2026-05-01 22:37:54,252 INFO [Manager] worker2@localhost accepted
+2026-05-01 22:37:54,253 INFO [Manager] Executing on worker2@localhost
+2026-05-01 22:37:54,253 INFO [Manager] SENT do_work to worker2@localhost
+2026-05-01 22:37:54,254 INFO [worker2] GOT: do_work
+2026-05-01 22:37:54,255 INFO [worker2] HANG fault (accept earlier, now not completing)
+2026-05-01 22:37:59,263 INFO [Manager] EXECUTE: timeout waiting for work_done from worker2@localhost
+2026-05-01 22:37:59,264 INFO [Manager] worker2@localhost failed to complete
+2026-05-01 22:37:59,264 INFO [Manager] Retry 1 for worker2@localhost
+2026-05-01 22:37:59,777 INFO [Manager] Negotiating with worker2@localhost
+2026-05-01 22:37:59,778 INFO [Manager] SENT task_request to worker2@localhost
+2026-05-01 22:37:59,778 INFO [worker2] GOT: task_request
+2026-05-01 22:37:59,779 INFO [worker2] task_accepted
+2026-05-01 22:37:59,779 INFO [Manager] worker2@localhost accepted
+2026-05-01 22:37:59,779 INFO [Manager] Executing on worker2@localhost
+2026-05-01 22:37:59,780 INFO [Manager] SENT do_work to worker2@localhost
+2026-05-01 22:37:59,780 INFO [worker2] GOT: do_work
+2026-05-01 22:38:00,283 INFO [worker2] work_done
+2026-05-01 22:38:00,284 INFO [Manager] Success in 12.51s
+2026-05-01 22:38:00,286 INFO 
+=== Episode 5 ===
+2026-05-01 22:38:00,287 INFO [Manager] Negotiating with worker3@localhost
+2026-05-01 22:38:00,288 INFO [Manager] SENT task_request to worker3@localhost
+2026-05-01 22:38:00,289 INFO [worker3] GOT: task_request
+2026-05-01 22:38:00,290 INFO [worker3] task_accepted
+2026-05-01 22:38:00,291 INFO [Manager] worker3@localhost accepted
+2026-05-01 22:38:00,291 INFO [Manager] Executing on worker3@localhost
+2026-05-01 22:38:00,292 INFO [Manager] SENT do_work to worker3@localhost
+2026-05-01 22:38:00,292 INFO [worker3] GOT: do_work
+2026-05-01 22:38:00,797 INFO [worker3] work_done
+2026-05-01 22:38:00,798 INFO [Manager] Success in 0.51s
+2026-05-01 22:38:00,798 INFO 
+=== Episode 6 ===
+2026-05-01 22:38:00,800 INFO [Manager] Negotiating with worker2@localhost
+2026-05-01 22:38:00,801 INFO [Manager] SENT task_request to worker2@localhost
+2026-05-01 22:38:00,801 INFO [worker2] GOT: task_request
+2026-05-01 22:38:00,801 INFO [worker2] NO REPLY fault (skipping reply)
+2026-05-01 22:38:03,813 INFO [Manager] NEGOTIATE: timeout waiting for reply from worker2@localhost
+2026-05-01 22:38:03,815 INFO [Manager] worker2@localhost failed to reply
+2026-05-01 22:38:03,817 INFO [Manager] Reassigned to worker3@localhost
+2026-05-01 22:38:04,033 INFO [Manager] Negotiating with worker3@localhost
+2026-05-01 22:38:04,034 INFO [Manager] SENT task_request to worker3@localhost
+2026-05-01 22:38:04,034 INFO [worker3] GOT: task_request
+2026-05-01 22:38:04,034 INFO [worker3] task_accepted
+2026-05-01 22:38:04,036 INFO [Manager] worker3@localhost accepted
+2026-05-01 22:38:04,036 INFO [Manager] Executing on worker3@localhost
+2026-05-01 22:38:04,037 INFO [Manager] SENT do_work to worker3@localhost
+2026-05-01 22:38:04,039 INFO [worker3] GOT: do_work
+2026-05-01 22:38:04,561 INFO [worker3] work_done
+2026-05-01 22:38:04,562 INFO [Manager] Success in 3.76s
+2026-05-01 22:38:04,564 INFO 
+=== Episode 7 ===
+2026-05-01 22:38:04,572 INFO [Manager] Negotiating with worker3@localhost
+2026-05-01 22:38:04,573 INFO [Manager] SENT task_request to worker3@localhost
+2026-05-01 22:38:04,574 INFO [worker3] GOT: task_request
+2026-05-01 22:38:04,574 INFO [worker3] task_accepted
+2026-05-01 22:38:04,574 INFO [Manager] worker3@localhost accepted
+2026-05-01 22:38:04,574 INFO [Manager] Executing on worker3@localhost
+2026-05-01 22:38:04,574 INFO [Manager] SENT do_work to worker3@localhost
+2026-05-01 22:38:04,574 INFO [worker3] GOT: do_work
+2026-05-01 22:38:05,082 INFO [worker3] work_done
+2026-05-01 22:38:05,083 INFO [Manager] Success in 0.52s
+2026-05-01 22:38:05,084 INFO 
+=== Episode 8 ===
+2026-05-01 22:38:05,086 INFO [Manager] Negotiating with worker2@localhost
+2026-05-01 22:38:05,087 INFO [Manager] SENT task_request to worker2@localhost
+2026-05-01 22:38:05,087 INFO [worker2] GOT: task_request
+2026-05-01 22:38:05,088 INFO [worker2] task_accepted
+2026-05-01 22:38:05,089 INFO [Manager] worker2@localhost accepted
+2026-05-01 22:38:05,090 INFO [Manager] Executing on worker2@localhost
+2026-05-01 22:38:05,090 INFO [Manager] SENT do_work to worker2@localhost
+2026-05-01 22:38:05,091 INFO [worker2] GOT: do_work
+2026-05-01 22:38:05,611 INFO [worker2] work_done
+2026-05-01 22:38:05,612 INFO [Manager] Success in 0.53s
+2026-05-01 22:38:05,618 INFO 
+=== Episode 9 ===
+2026-05-01 22:38:05,620 INFO [Manager] Negotiating with worker3@localhost
+2026-05-01 22:38:05,620 INFO [Manager] SENT task_request to worker3@localhost
+2026-05-01 22:38:05,620 INFO [worker3] GOT: task_request
+2026-05-01 22:38:05,621 INFO [worker3] task_accepted
+2026-05-01 22:38:05,621 INFO [Manager] worker3@localhost accepted
+2026-05-01 22:38:05,622 INFO [Manager] Executing on worker3@localhost
+2026-05-01 22:38:05,622 INFO [Manager] SENT do_work to worker3@localhost
+2026-05-01 22:38:05,622 INFO [worker3] GOT: do_work
+2026-05-01 22:38:06,134 INFO [worker3] work_done
+2026-05-01 22:38:06,136 INFO [Manager] Success in 0.52s
+2026-05-01 22:38:06,137 INFO 
+=== Episode 10 ===
+2026-05-01 22:38:06,138 INFO [Manager] Negotiating with worker2@localhost
+2026-05-01 22:38:06,139 INFO [Manager] SENT task_request to worker2@localhost
+2026-05-01 22:38:06,139 INFO [worker2] GOT: task_request
+2026-05-01 22:38:06,139 INFO [worker2] task_accepted
+2026-05-01 22:38:06,139 INFO [Manager] worker2@localhost accepted
+2026-05-01 22:38:06,139 INFO [Manager] Executing on worker2@localhost
+2026-05-01 22:38:06,139 INFO [Manager] SENT do_work to worker2@localhost
+2026-05-01 22:38:06,139 INFO [worker2] GOT: do_work
+2026-05-01 22:38:06,646 INFO [worker2] work_done
+2026-05-01 22:38:06,646 INFO [Manager] Success in 0.51s
+2026-05-01 22:38:06,647 INFO 
+=== Episode 11 ===
+2026-05-01 22:38:06,648 INFO [Manager] Negotiating with worker2@localhost
+2026-05-01 22:38:06,648 INFO [Manager] SENT task_request to worker2@localhost
+2026-05-01 22:38:06,649 INFO [worker2] GOT: task_request
+2026-05-01 22:38:06,649 INFO [worker2] task_accepted
+2026-05-01 22:38:06,650 INFO [Manager] worker2@localhost accepted
+2026-05-01 22:38:06,650 INFO [Manager] Executing on worker2@localhost
+2026-05-01 22:38:06,650 INFO [Manager] SENT do_work to worker2@localhost
+2026-05-01 22:38:06,651 INFO [worker2] GOT: do_work
+2026-05-01 22:38:07,165 INFO [worker2] work_done
+2026-05-01 22:38:07,167 INFO [Manager] Success in 0.52s
+2026-05-01 22:38:07,170 INFO 
+=== Episode 12 ===
+2026-05-01 22:38:07,171 INFO [Manager] Negotiating with worker3@localhost
+2026-05-01 22:38:07,171 INFO [Manager] SENT task_request to worker3@localhost
+2026-05-01 22:38:07,172 INFO [worker3] GOT: task_request
+2026-05-01 22:38:07,172 INFO [worker3] task_accepted
+2026-05-01 22:38:07,172 INFO [Manager] worker3@localhost accepted
+2026-05-01 22:38:07,173 INFO [Manager] Executing on worker3@localhost
+2026-05-01 22:38:07,174 INFO [Manager] SENT do_work to worker3@localhost
+2026-05-01 22:38:07,174 INFO [worker3] GOT: do_work
+2026-05-01 22:38:07,690 INFO [worker3] work_done
+2026-05-01 22:38:07,690 INFO [Manager] Success in 0.52s
+2026-05-01 22:38:07,692 INFO 
+=== Episode 13 ===
+2026-05-01 22:38:07,693 INFO [Manager] Negotiating with worker2@localhost
+2026-05-01 22:38:07,693 INFO [Manager] SENT task_request to worker2@localhost
+2026-05-01 22:38:07,694 INFO [worker2] GOT: task_request
+2026-05-01 22:38:07,694 INFO [worker2] NO REPLY fault (skipping reply)
+2026-05-01 22:38:10,707 INFO [Manager] NEGOTIATE: timeout waiting for reply from worker2@localhost
+2026-05-01 22:38:10,708 INFO [Manager] worker2@localhost failed to reply
+2026-05-01 22:38:10,709 INFO [Manager] Reassigned to worker3@localhost
+2026-05-01 22:38:10,925 INFO [Manager] Negotiating with worker3@localhost
+2026-05-01 22:38:10,925 INFO [Manager] SENT task_request to worker3@localhost
+2026-05-01 22:38:10,926 INFO [worker3] GOT: task_request
+2026-05-01 22:38:10,928 INFO [worker3] task_accepted
+2026-05-01 22:38:10,928 INFO [Manager] worker3@localhost accepted
+2026-05-01 22:38:10,928 INFO [Manager] Executing on worker3@localhost
+2026-05-01 22:38:10,929 INFO [Manager] SENT do_work to worker3@localhost
+2026-05-01 22:38:10,929 INFO [worker3] GOT: do_work
+2026-05-01 22:38:11,439 INFO [worker3] work_done
+2026-05-01 22:38:11,439 INFO [Manager] Success in 3.75s
+2026-05-01 22:38:11,441 INFO 
+=== Episode 14 ===
+2026-05-01 22:38:11,443 INFO [Manager] Negotiating with worker2@localhost
+2026-05-01 22:38:11,446 INFO [Manager] SENT task_request to worker2@localhost
+2026-05-01 22:38:11,447 INFO [worker2] GOT: task_request
+2026-05-01 22:38:11,451 INFO [worker2] NO REPLY fault (skipping reply)
+2026-05-01 22:38:14,454 INFO [Manager] NEGOTIATE: timeout waiting for reply from worker2@localhost
+2026-05-01 22:38:14,456 INFO [Manager] worker2@localhost failed to reply
+2026-05-01 22:38:14,470 INFO [Manager] Reassigned to worker1@localhost
+2026-05-01 22:38:14,684 INFO [Manager] Negotiating with worker1@localhost
+2026-05-01 22:38:14,686 INFO [Manager] SENT task_request to worker1@localhost
+2026-05-01 22:38:14,687 INFO [worker1] GOT: task_request
+2026-05-01 22:38:14,687 INFO [worker1] task_accepted
+2026-05-01 22:38:14,689 INFO [Manager] worker1@localhost accepted
+2026-05-01 22:38:14,689 INFO [Manager] Executing on worker1@localhost
+2026-05-01 22:38:14,689 INFO [Manager] SENT do_work to worker1@localhost
+2026-05-01 22:38:14,690 INFO [worker1] GOT: do_work
+2026-05-01 22:38:15,201 INFO [worker1] work_done
+2026-05-01 22:38:15,202 INFO [Manager] Success in 3.76s
+2026-05-01 22:38:15,203 INFO 
+=== Episode 15 ===
+2026-05-01 22:38:15,205 INFO [Manager] Negotiating with worker2@localhost
+2026-05-01 22:38:15,206 INFO [Manager] SENT task_request to worker2@localhost
+2026-05-01 22:38:15,206 INFO [worker2] GOT: task_request
+2026-05-01 22:38:15,208 INFO [worker2] task_accepted
+2026-05-01 22:38:15,208 INFO [Manager] worker2@localhost accepted
+2026-05-01 22:38:15,208 INFO [Manager] Executing on worker2@localhost
+2026-05-01 22:38:15,208 INFO [Manager] SENT do_work to worker2@localhost
+2026-05-01 22:38:15,209 INFO [worker2] GOT: do_work
+2026-05-01 22:38:15,716 INFO [worker2] work_done
+2026-05-01 22:38:15,718 INFO [Manager] Success in 0.51s
+2026-05-01 22:38:15,718 INFO 
+=== Episode 16 ===
+2026-05-01 22:38:15,719 INFO [Manager] Negotiating with worker2@localhost
+2026-05-01 22:38:15,720 INFO [Manager] SENT task_request to worker2@localhost
+2026-05-01 22:38:15,721 INFO [worker2] GOT: task_request
+2026-05-01 22:38:15,722 INFO [worker2] task_accepted
+2026-05-01 22:38:15,723 INFO [Manager] worker2@localhost accepted
+2026-05-01 22:38:15,724 INFO [Manager] Executing on worker2@localhost
+2026-05-01 22:38:15,724 INFO [Manager] SENT do_work to worker2@localhost
+2026-05-01 22:38:15,725 INFO [worker2] GOT: do_work
+2026-05-01 22:38:16,243 INFO [worker2] work_done
+2026-05-01 22:38:16,245 INFO [Manager] Success in 0.53s
+2026-05-01 22:38:16,260 INFO 
+=== Episode 17 ===
+2026-05-01 22:38:16,269 INFO [Manager] Negotiating with worker1@localhost
+2026-05-01 22:38:16,270 INFO [Manager] SENT task_request to worker1@localhost
+2026-05-01 22:38:16,270 INFO [worker1] GOT: task_request
+2026-05-01 22:38:16,271 INFO [worker1] task_accepted
+2026-05-01 22:38:16,272 INFO [Manager] worker1@localhost accepted
+2026-05-01 22:38:16,272 INFO [Manager] Executing on worker1@localhost
+2026-05-01 22:38:16,273 INFO [Manager] SENT do_work to worker1@localhost
+2026-05-01 22:38:16,273 INFO [worker1] GOT: do_work
+2026-05-01 22:38:16,787 INFO [worker1] work_done
+2026-05-01 22:38:16,791 INFO [Manager] Success in 0.53s
+2026-05-01 22:38:16,793 INFO 
+=== Episode 18 ===
+2026-05-01 22:38:16,796 INFO [Manager] Negotiating with worker3@localhost
+2026-05-01 22:38:16,800 INFO [Manager] SENT task_request to worker3@localhost
+2026-05-01 22:38:16,801 INFO [worker3] GOT: task_request
+2026-05-01 22:38:16,802 INFO [worker3] task_accepted
+2026-05-01 22:38:16,803 INFO [Manager] worker3@localhost accepted
+2026-05-01 22:38:16,804 INFO [Manager] Executing on worker3@localhost
+2026-05-01 22:38:16,804 INFO [Manager] SENT do_work to worker3@localhost
+2026-05-01 22:38:16,806 INFO [worker3] GOT: do_work
+2026-05-01 22:38:17,314 INFO [worker3] work_done
+2026-05-01 22:38:17,316 INFO [Manager] Success in 0.52s
+2026-05-01 22:38:17,317 INFO 
+=== Episode 19 ===
+2026-05-01 22:38:17,319 INFO [Manager] Negotiating with worker3@localhost
+2026-05-01 22:38:17,319 INFO [Manager] SENT task_request to worker3@localhost
+2026-05-01 22:38:17,320 INFO [worker3] GOT: task_request
+2026-05-01 22:38:17,321 INFO [worker3] task_accepted
+2026-05-01 22:38:17,321 INFO [Manager] worker3@localhost accepted
+2026-05-01 22:38:17,323 INFO [Manager] Executing on worker3@localhost
+2026-05-01 22:38:17,323 INFO [Manager] SENT do_work to worker3@localhost
+2026-05-01 22:38:17,323 INFO [worker3] GOT: do_work
+2026-05-01 22:38:17,826 INFO [worker3] work_done
+2026-05-01 22:38:17,827 INFO [Manager] Success in 0.51s
+2026-05-01 22:38:17,829 INFO 
+=== Episode 20 ===
+2026-05-01 22:38:17,830 INFO [Manager] Negotiating with worker2@localhost
+2026-05-01 22:38:17,831 INFO [Manager] SENT task_request to worker2@localhost
+2026-05-01 22:38:17,832 INFO [worker2] GOT: task_request
+2026-05-01 22:38:17,833 INFO [worker2] task_accepted
+2026-05-01 22:38:17,834 INFO [Manager] worker2@localhost accepted
+2026-05-01 22:38:17,835 INFO [Manager] Executing on worker2@localhost
+2026-05-01 22:38:17,836 INFO [Manager] SENT do_work to worker2@localhost
+2026-05-01 22:38:17,836 INFO [worker2] GOT: do_work
+2026-05-01 22:38:18,353 INFO [worker2] work_done
+2026-05-01 22:38:18,356 INFO [Manager] Success in 0.53s
+2026-05-01 22:38:18,359 INFO 
+[Manager] All episodes completed. Stopping.
+2026-05-01 22:38:18,484 INFO 
+==================================================
+2026-05-01 22:38:18,485 INFO SIMULATION REPORT
+2026-05-01 22:38:18,486 INFO ==================================================
+2026-05-01 22:38:18,486 INFO Task completion rate: 100.00%
+2026-05-01 22:38:18,488 INFO Average completion time: 1.77s
+2026-05-01 22:38:18,488 INFO Number of reassignments: 6
+2026-05-01 22:38:18,488 INFO Failure recovery success rate: 100.00%
+2026-05-01 22:38:18,489 INFO ==================================================
+2026-05-01 22:38:18,490 INFO [Manager] Saved full log to task_log.json
+2026-05-01 22:38:18,492 INFO [Manager] Saved CSV to task_log.csv
+2026-05-03 20:40:21,052 INFO [worker1] WorkerAgent started
+2026-05-03 20:40:21,418 INFO [worker2] WorkerAgent started
+2026-05-03 20:40:21,767 INFO [worker3] WorkerAgent started
+2026-05-03 20:40:22,099 INFO [Manager] ManagerAgent started
+2026-05-03 20:40:22,099 INFO 
+=== Episode 1 ===
+2026-05-03 20:40:22,103 INFO [Manager] Negotiating with worker1@localhost
+2026-05-03 20:40:22,103 INFO [Manager] SENT task_request to worker1@localhost
+2026-05-03 20:40:22,103 INFO [worker1] GOT: task_request
+2026-05-03 20:40:22,104 INFO [worker1] task_accepted
+2026-05-03 20:40:22,104 INFO [Manager] worker1@localhost accepted
+2026-05-03 20:40:22,105 INFO [Manager] Executing on worker1@localhost
+2026-05-03 20:40:22,105 INFO [Manager] SENT do_work to worker1@localhost
+2026-05-03 20:40:22,106 INFO [worker1] GOT: do_work
+2026-05-03 20:40:22,620 INFO [worker1] work_done
+2026-05-03 20:40:22,624 INFO [Manager] Success in 0.52s
+2026-05-03 20:40:22,630 INFO 
+=== Episode 2 ===
+2026-05-03 20:40:22,646 INFO [Manager] Negotiating with worker1@localhost
+2026-05-03 20:40:22,648 INFO [Manager] SENT task_request to worker1@localhost
+2026-05-03 20:40:22,648 INFO [worker1] GOT: task_request
+2026-05-03 20:40:22,649 INFO [worker1] task_accepted
+2026-05-03 20:40:22,654 INFO [Manager] worker1@localhost accepted
+2026-05-03 20:40:22,656 INFO [Manager] Executing on worker1@localhost
+2026-05-03 20:40:22,657 INFO [Manager] SENT do_work to worker1@localhost
+2026-05-03 20:40:22,662 INFO [worker1] GOT: do_work
+2026-05-03 20:40:22,679 INFO [worker1] HANG fault (accept earlier, now not completing)
+2026-05-03 20:40:27,667 INFO [Manager] EXECUTE: timeout waiting for work_done from worker1@localhost
+2026-05-03 20:40:27,668 INFO [Manager] worker1@localhost failed to complete
+2026-05-03 20:40:27,669 INFO [Manager] Retry 1 for worker1@localhost
+2026-05-03 20:40:28,178 INFO [Manager] Negotiating with worker1@localhost
+2026-05-03 20:40:28,179 INFO [Manager] SENT task_request to worker1@localhost
+2026-05-03 20:40:28,179 INFO [worker1] GOT: task_request
+2026-05-03 20:40:28,180 INFO [worker1] task_accepted
+2026-05-03 20:40:28,180 INFO [Manager] worker1@localhost accepted
+2026-05-03 20:40:28,180 INFO [Manager] Executing on worker1@localhost
+2026-05-03 20:40:28,180 INFO [Manager] SENT do_work to worker1@localhost
+2026-05-03 20:40:28,182 INFO [worker1] GOT: do_work
+2026-05-03 20:40:28,693 INFO [worker1] work_done
+2026-05-03 20:40:28,695 INFO [Manager] Success in 6.07s
+2026-05-03 20:40:28,696 INFO 
+=== Episode 3 ===
+2026-05-03 20:40:28,697 INFO [Manager] Negotiating with worker3@localhost
+2026-05-03 20:40:28,697 INFO [Manager] SENT task_request to worker3@localhost
+2026-05-03 20:40:28,697 INFO [worker3] GOT: task_request
+2026-05-03 20:40:28,697 INFO [worker3] task_accepted
+2026-05-03 20:40:28,698 INFO [Manager] worker3@localhost accepted
+2026-05-03 20:40:28,698 INFO [Manager] Executing on worker3@localhost
+2026-05-03 20:40:28,700 INFO [Manager] SENT do_work to worker3@localhost
+2026-05-03 20:40:28,702 INFO [worker3] GOT: do_work
+2026-05-03 20:40:29,217 INFO [worker3] work_done
+2026-05-03 20:40:29,218 INFO [Manager] Success in 0.52s
+2026-05-03 20:40:29,218 INFO 
+=== Episode 4 ===
+2026-05-03 20:40:29,218 INFO [Manager] Negotiating with worker3@localhost
+2026-05-03 20:40:29,220 INFO [Manager] SENT task_request to worker3@localhost
+2026-05-03 20:40:29,220 INFO [worker3] GOT: task_request
+2026-05-03 20:40:29,221 INFO [worker3] NO REPLY fault (skipping reply)
+2026-05-03 20:40:32,227 INFO [Manager] NEGOTIATE: timeout waiting for reply from worker3@localhost
+2026-05-03 20:40:32,228 INFO [Manager] worker3@localhost failed to reply
+2026-05-03 20:40:32,229 INFO [Manager] Reassigned to worker2@localhost
+2026-05-03 20:40:32,433 INFO [Manager] Negotiating with worker2@localhost
+2026-05-03 20:40:32,438 INFO [Manager] SENT task_request to worker2@localhost
+2026-05-03 20:40:32,438 INFO [worker2] GOT: task_request
+2026-05-03 20:40:32,438 INFO [worker2] task_accepted
+2026-05-03 20:40:32,438 INFO [Manager] worker2@localhost accepted
+2026-05-03 20:40:32,438 INFO [Manager] Executing on worker2@localhost
+2026-05-03 20:40:32,438 INFO [Manager] SENT do_work to worker2@localhost
+2026-05-03 20:40:32,438 INFO [worker2] GOT: do_work
+2026-05-03 20:40:32,947 INFO [worker2] work_done
+2026-05-03 20:40:32,948 INFO [Manager] Success in 3.73s
+2026-05-03 20:40:32,951 INFO 
+=== Episode 5 ===
+2026-05-03 20:40:32,953 INFO [Manager] Negotiating with worker2@localhost
+2026-05-03 20:40:32,953 INFO [Manager] SENT task_request to worker2@localhost
+2026-05-03 20:40:32,953 INFO [worker2] GOT: task_request
+2026-05-03 20:40:32,954 INFO [worker2] NO REPLY fault (skipping reply)
+2026-05-03 20:40:35,960 INFO [Manager] NEGOTIATE: timeout waiting for reply from worker2@localhost
+2026-05-03 20:40:35,961 INFO [Manager] worker2@localhost failed to reply
+2026-05-03 20:40:35,962 INFO [Manager] Reassigned to worker1@localhost
+2026-05-03 20:40:36,164 INFO [Manager] Negotiating with worker1@localhost
+2026-05-03 20:40:36,165 INFO [Manager] SENT task_request to worker1@localhost
+2026-05-03 20:40:36,165 INFO [worker1] GOT: task_request
+2026-05-03 20:40:36,165 INFO [worker1] task_accepted
+2026-05-03 20:40:36,165 INFO [Manager] worker1@localhost accepted
+2026-05-03 20:40:36,167 INFO [Manager] Executing on worker1@localhost
+2026-05-03 20:40:36,167 INFO [Manager] SENT do_work to worker1@localhost
+2026-05-03 20:40:36,168 INFO [worker1] GOT: do_work
+2026-05-03 20:40:36,682 INFO [worker1] work_done
+2026-05-03 20:40:36,685 INFO [Manager] Success in 3.73s
+2026-05-03 20:40:36,686 INFO 
+=== Episode 6 ===
+2026-05-03 20:40:36,687 INFO [Manager] Negotiating with worker3@localhost
+2026-05-03 20:40:36,688 INFO [Manager] SENT task_request to worker3@localhost
+2026-05-03 20:40:36,688 INFO [worker3] GOT: task_request
+2026-05-03 20:40:36,688 INFO [worker3] task_accepted
+2026-05-03 20:40:36,692 INFO [Manager] worker3@localhost accepted
+2026-05-03 20:40:36,697 INFO [Manager] Executing on worker3@localhost
+2026-05-03 20:40:36,698 INFO [Manager] SENT do_work to worker3@localhost
+2026-05-03 20:40:36,698 INFO [worker3] GOT: do_work
